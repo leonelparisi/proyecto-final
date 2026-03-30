@@ -1,0 +1,75 @@
+//VARIABLES
+@use "../utilities/variables" as*;
+
+//MIXIN
+@use "../utilities/mixin" as*;
+
+/* estilos del header */
+
+ header{
+    background-color: $color-principal;
+    margin: 10px;
+    border: 5px solid $color-border-uno;
+    img{
+    margin-left: 15px;
+    margin-top: 15px;
+    border: 2px solid $color-border-dos;
+    @include imagen(10%);
+    }
+}
+
+/* estilos del main */
+main{
+    background-color: $color-principal;
+    margin: 10px;
+    padding: 10px;
+    margin-bottom: 30px;
+    padding-bottom: 90px;
+    border: 5px solid $color-border-uno;
+    h1{
+      color: $color-tipografia;
+      @include text-center;
+      background-color: $color-secundario;
+      margin-bottom: 2rem;
+      border: 3px solid $color-border-tres;
+      }
+    h2{
+        color: $color-tipografia;
+        @include text-center;
+        background-color: $color-secundario;
+        @include imagen (40%);
+        margin-left: 30%;
+        margin-bottom: 2rem;
+        border: 3px solid $color-border-tres;
+      } 
+      .texto{
+        color: $color-tipografia-dos;
+        @include text-center;
+        @include font-size (20px);
+      }
+      img{
+        background-color: $color-terciario;
+        border: 3px solid $color-border-cuatro;
+      }
+      .img-local{
+         @include text-center;
+         color: $color-tipografia-dos;
+         @include font-size (20px);
+      }
+      .img-local img{
+        @include imagen (40%);
+         margin-right: 5rem;
+      }
+    } 
+  
+    /* estilo del footer */
+    footer{
+        color: $color-tipografia-tres;
+        @include text-center;
+        margin: 10px 10px;
+        margin-bottom: 20px;
+        padding: 5px;
+        border: 5px solid $color-border-uno;
+        background-color: $color-principal;
+    }
+    

@@ -1,0 +1,10 @@
+//RESET
+@use "base/reset";
+//HOME
+@use "pages/home";
+//MQ MOBILE
+@use "layout/mq-mobile";
+//MQ TABLET 
+@use "layout/mq-tablet";
+//MQ DESKTOP
+@use "layout/mq.desktop";

@@ -1,0 +1,22 @@
+//VARIABLES 
+@use "../utilities/variables" as*;
+//MIXIN
+@use "../utilities/mixin" as*;
+
+/*mq tablet*/
+@media (min-width: 800px){
+    main section{
+        display: grid;
+        @include grilla(repeat(3,1fr), repeat(3,60%));
+        .imagen-siete , .imagen-ocho{
+            display: none;
+        }
+        img{
+            @include imagen (60%);
+            margin-left: 2rem;
+        }
+        .logo-cuatro{
+            display: none;
+        }
+    }
+}

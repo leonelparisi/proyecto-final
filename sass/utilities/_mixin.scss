@@ -1,0 +1,25 @@
+//con parametros
+@mixin grilla ($colum , $row){
+    grid-template-columns: $colum;
+    grid-template-rows: $row;
+}
+
+//sin parametros
+@mixin flex-column {
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+}
+
+//con/sin
+@mixin imagen($width){
+    width: $width;
+}
+
+@mixin text-center {
+  text-align: center;
+}
+
+@mixin font-size($size) {
+  font-size: $size;
+}

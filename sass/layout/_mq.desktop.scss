@@ -1,0 +1,21 @@
+//VARIABLES 
+@use "../utilities/variables" as*;
+//MIXIN
+@use "../utilities/mixin" as*;
+
+@media (min-width: 1024px){
+    main section{
+        display: grid;
+        @include grilla (repeat(4,1fr), repeat(2,55%));
+        .imagen-siete , .imagen-ocho{
+            display: block;
+        }
+        .logo-cuatro{
+            display: block;
+        }
+        img{
+            @include imagen (60%); 
+            margin-left: 15%;
+        }
+    }
+}
